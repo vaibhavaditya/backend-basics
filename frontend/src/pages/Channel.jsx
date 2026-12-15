@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import axios from 'axios';
 import api, { ENDPOINTS, errorMessage, toggleSubscription } from '../api';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../Context/AuthContext';
 import Avatar from '../components/Avatar';
 import VideoCard, { SkeletonCard, videoGridClass } from '../components/VideoCard';
 
