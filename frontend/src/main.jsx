@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { Provider } from 'react-redux';
 import { createBrowserRouter, createRoutesFromElements, Route, RouterProvider } from 'react-router-dom';
 import { store } from './store/index.js';
-import { AuthProvider } from './Context/AuthContext.jsx';
+import { AuthProvider } from './Context/AuthProvider.jsx';
 import ProtectedRoute from './components/ProtectedRoute.jsx';
 import Layout from './Layout.jsx';
 import Home from './pages/Home.jsx';
